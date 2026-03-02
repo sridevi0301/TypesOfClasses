@@ -27,7 +27,13 @@ public class Program
         doctor.Name = "prashanth";
         doctor.Specialization = "string";
         csd.AddToList(doctor);
-        var doctorList= csd.GetList();
+        Doctor doctor2 = new Doctor();
+        doctor2.Id = 2;
+        doctor2.Name = "prashanth";
+        doctor2.Specialization = "string";
+        csd.AddToList(doctor);
+        var doctorList = csd.GetList();
+        
         foreach (var item in doctorList)
         {
             Console.WriteLine($"{item.Id},{item.Name},{item.Specialization}");
